@@ -1,0 +1,12 @@
+# Base de datos
+hazlog.db
+*.db
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Config local
+config.local.php
